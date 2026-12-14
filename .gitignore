@@ -1,0 +1,11 @@
+node_modules
+dist
+build
+*.log
+.DS_Store
+*.tsbuildinfo
+visual-test-results.json
+screenshot-*.png
+screenshot-detailed-*.png
+visual-debug/
+*.cjs
